@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ix-primary: #e51a4b;
+  --color-ix-primary-hover: #c91541;
+  --color-ix-dark: #0b1310;
+  --color-ix-navy: #00060d;
+  --color-ix-ink: #111111;
+  --color-ix-text: #32353b;
+  --color-ix-muted: #6b7280;
+  --color-ix-surface-soft: #f7f8f8;
+  --color-ix-surface-blue: #eff4f7;
+  --color-ix-surface-warm: #f4f2f1;
+  --color-ix-surface-gray: #ebebeb;
+  --color-ix-surface-faq: #faf9f9;
+  --color-ix-success: #198838;
+
+  --font-sans: var(--font-poppins), "Poppins", system-ui, -apple-system, sans-serif;
+  --font-inter: var(--font-inter), "Inter", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #111111;
+  font-family: var(--font-poppins), "Poppins", system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.ix-card-shadow {
+  box-shadow:
+    0px 2px 4px rgba(0, 0, 0, 0.08),
+    0px 7px 14px rgba(0, 0, 0, 0.06),
+    0px 16px 24px rgba(0, 0, 0, 0.03);
+}
+
+.ix-soft-shadow {
+  box-shadow:
+    0px 1px 3px rgba(0, 0, 0, 0.08),
+    0px 6px 14px rgba(0, 0, 0, 0.05);
+}
+
+.ix-presence-stats-bg {
+  background: linear-gradient(90deg, #1c0309 0%, #820f2b 50%, #1c0309 100%);
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
